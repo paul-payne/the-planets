@@ -1,0 +1,184 @@
+	/* Select elements by tag names */
+      
+      body {
+		color:#dddddd;
+		background-color:black;
+            font-family:verdana,sans-serif;
+
+            display:flex;
+            flex-direction:column;
+            justify-content:space-between;
+            height:100vh;
+		}
+
+
+      header, footer{
+            text-align:center;
+      }
+
+
+/* 
+--------------------------
+
+heading tags 
+
+--------------------------
+*/
+
+
+
+      h1{
+           font-size:4em;
+           font-weight:bold; 
+           margin-top:2rem;
+           margin-bottom:0rem;
+      }
+
+      h2{
+            font-size:2em;
+            margin-top:0rem;
+      }
+
+
+      #banner {
+            width: 90%;
+            border: 1px solid white;
+      }
+
+
+/*
+      navigation
+ */     
+
+      nav{
+      width: 90%;
+      border-bottom: 1px solid white;
+      margin:0rem auto;
+      font-size:1.1rem;
+      }
+
+      nav > ul {
+            list-style-type:none;
+      }
+
+      nav li{
+            display:inline;
+      }
+
+      nav a{
+      margin:1rem;
+      color:lavender;
+      }
+
+
+/* remove the default underline for anchor tags */ 
+
+
+      a{
+            color:white;
+            text-decoration:none;
+      }
+
+
+      article{
+            max-width:40rem;
+            padding:1rem;
+            margin:0rem auto;
+      }
+
+      /*
+      specifications table
+      */
+
+      #orbits{
+            text-align:right;
+            width:fit-content;
+            border:1px solid white;
+            border-collapse:collapse;
+      }
+
+      #orbits > caption {
+        font-size: 1.2rem;
+        letter-spacing: 0.3rem;
+        padding: 0.5rem;
+      }
+
+      #orbits td,th{
+        padding:0.3rem;
+        border:1px solid white;
+      }
+
+      .name {
+            text-align:left;
+      }
+
+      .inner {
+            background-color:#1c4545;
+      }
+     
+      .outer {
+            background-color:rgb(75, 20, 20);
+      }
+
+      .emphasis {
+            font-style:italic;
+      }
+
+      /*
+      specifications list
+      */
+
+      #planet-details{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:space-around;
+
+            max-width:100%
+      }
+
+      #planet-details > section{
+
+            display:flex;
+            flex-direction:column;
+            justify-content:space-between;
+            align-items: center;
+
+            border: 1px solid white;
+            max-width: 20rem;
+            margin: 2rem 1rem;
+            padding: 1rem;
+        }
+
+      /*
+      tour page
+      */
+
+      #tour-article{
+            max-width:100%;
+            margin:0rem 0rem;
+      }
+
+      #tour-h2{
+            text-align:center
+      }
+
+      #planet-list{
+            /* all the children inside the list is controlled by the flexbox */
+            display:flex;
+            /* wrap the row */
+            flex-wrap:wrap;
+            /*justify content*/
+            justify-content:space-around;
+
+            /* control the bullet of the order list*/
+            list-style-type:upper-roman;
+
+            /* make the bullet number big */
+            font-size:2rem;
+
+      }
+
+      #planet-list > li {
+            margin:2rem 4rem;
+            text-align:center;
+} 
